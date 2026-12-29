@@ -503,7 +503,7 @@ Found JPEGView [sylikc.JPEGView] Version 1.1.43
 This application is licensed to you by its owner.
 Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
 Downloading https://github.com/sylikc/jpegview/releases/download/v1.1.43/JPEGView64_en-us_1.1.43.msi
-  ¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦¦  4.23 MB / 4.23 MB
+  Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦Â¦  4.23 MB / 4.23 MB
 Successfully verified installer hash
 Starting package install...
 Successfully installed
@@ -539,3 +539,4 @@ Thanks to Alliance for Open Media for [libavif](https://github.com/AOMediaCodec/
 Thanks to [kuba zip](https://github.com/kuba--/zip) and [miniz](https://github.com/richgel999/miniz), the *single file* zip library!
 Thanks to [rikyoz's bit7z](https://github.com/rikyoz/bit7z) for very easy to use wrapper for 7zip.
 Thanks to nikai/aviscaerulea's [jpegview-nt fork](https://github.com/aviscaerulea/jpegview-nt/) illustrating SVG & PDF support, and sammycage for its underlying [lunasvg](https://github.com/sammycage/lunasvg).
+
